@@ -1,0 +1,11 @@
+# Node.js
+node_modules/
+npm-debug.log
+.env
+
+# Next.js
+.next/
+.next-local/
+output/
+
+# Additional entries can be added as needed
